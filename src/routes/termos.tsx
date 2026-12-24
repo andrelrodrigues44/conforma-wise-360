@@ -14,11 +14,11 @@ const sections = [
   },
   {
     title: "2. O que é o Conforma360.",
-    text: "Plataforma de gestão de conformidade, meio ambiente, segurança do trabalho, compliance legal e ESG, operada pela CONFORMA360 LTDA, CNPJ 69.974.414/0001-18, oferecida por planos de assinatura mensal, com teste gratuito de 14 dias.",
+    text: "Plataforma de gestão de conformidade, meio ambiente, segurança do trabalho, compliance legal e ESG, operada pela CONFORMA360 LTDA, CNPJ 69.974.414/0001-18, oferecida por planos de assinatura mensal, semestral ou anual, com teste gratuito de 14 dias.",
   },
   {
     title: "3. Teste gratuito e assinatura.",
-    text: "O teste de 14 dias dá acesso completo à plataforma, sem necessidade de cartão de crédito para começar. Após o período de teste, a continuidade de uso depende da contratação de um plano pago. Não há fidelidade contratual — o cancelamento pode ser feito a qualquer momento.",
+    text: "O teste de 14 dias dá acesso completo à plataforma, sem necessidade de cartão de crédito para começar. Após o período de teste, a continuidade de uso depende da contratação de um plano pago. No plano mensal não há fidelidade contratual — o cancelamento pode ser feito a qualquer momento. Nos planos semestral e anual valem as condições de prazo e cancelamento da contratação. Os preços são reajustados anualmente pelo IPCA.",
   },
   {
     title: "4. Propriedade intelectual.",
@@ -73,7 +73,7 @@ function TermsPage() {
           </Link>
 
           <h1 className="mt-6 text-3xl font-extrabold text-graphite sm:text-4xl">Termos de Uso</h1>
-          <p className="mt-3 text-sm text-muted-foreground">(Última atualização: 04/11/2026)</p>
+          <p className="mt-3 text-sm text-muted-foreground">(Última atualização: 24/12/2026)</p>
 
           <div className="prose-conforma mt-10 grid gap-5">
             {sections.map((section) => (
