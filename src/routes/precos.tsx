@@ -38,12 +38,16 @@ const planos = [
   {
     nome: "Essencial",
     preco: "297",
+    semestral: "267",
+    anual: "237",
     destaque: false,
     itens: ["Inspeções & SST", "Gestão de EPI"],
   },
   {
     nome: "Profissional",
     preco: "597",
+    semestral: "537",
+    anual: "477",
     destaque: true,
     selo: "Mais escolhido",
     itens: [
@@ -56,6 +60,8 @@ const planos = [
   {
     nome: "Enterprise",
     preco: "997",
+    semestral: "897",
+    anual: "800",
     destaque: false,
     itens: [
       "Tudo do Profissional",
@@ -79,7 +85,13 @@ const faq = [
   },
   {
     pergunta: "Tem contrato de fidelidade?",
-    resposta: "Não. A cobrança é mensal e você pode cancelar quando quiser, sem multa.",
+    resposta:
+      "No plano mensal, não: você cancela quando quiser, sem multa. Nos planos semestral e anual o preço fica travado durante o período e, em caso de cancelamento antes do fim, o tempo usado é calculado pelo preço mensal.",
+  },
+  {
+    pergunta: "Os preços são reajustados?",
+    resposta:
+      "Sim, uma vez por ano, pelo IPCA. Nos planos semestral e anual o preço fica travado durante o período contratado.",
   },
   {
     pergunta: "O que é o Conforma360 RAC?",
@@ -106,7 +118,7 @@ function PrecosPage() {
             </h1>
             <p className="mt-5 text-lg text-muted-foreground">
               Teste grátis por 14 dias com acesso completo à plataforma. Depois, escolha o plano
-              ideal pro tamanho da sua operação. Sem fidelidade, cancele quando quiser.
+              ideal pro tamanho da sua operação. No plano mensal não há fidelidade.
             </p>
           </div>
 
@@ -130,6 +142,11 @@ function PrecosPage() {
                   <span className="text-4xl font-extrabold text-graphite">{p.preco}</span>
                   <span className="text-sm text-muted-foreground">/mês</span>
                 </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Semestral: <strong className="text-graphite">R$ {p.semestral}/mês</strong>
+                  <br />
+                  Anual: <strong className="text-graphite">R$ {p.anual}/mês</strong>
+                </p>
                 <ul className="mt-6 grid gap-3">
                   {p.itens.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
@@ -152,6 +169,11 @@ function PrecosPage() {
               </article>
             ))}
           </div>
+
+          <p className="mx-auto mt-6 max-w-3xl text-center text-sm text-muted-foreground">
+            Planos semestral (6 meses) e anual (12 meses) são contratados com a nossa equipe, com o
+            preço travado no período. Preços reajustados anualmente pelo IPCA.
+          </p>
 
           <div className="mx-auto mt-8 max-w-6xl rounded-2xl border border-border bg-accent p-6 text-center sm:p-8">
             <p className="text-sm text-accent-foreground">
